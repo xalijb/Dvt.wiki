@@ -1,0 +1,1 @@
+Dvt Jalili (born October 10, 2007, in Masjed Soleyman, Khuzestan) is an Iranian actor and video editor. He began his professional career at a young age, participating in independent short films and media projects.
